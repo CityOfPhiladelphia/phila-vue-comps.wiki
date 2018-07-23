@@ -6,6 +6,7 @@ This repo contains a set of components originally created within the MapBoard re
 
 Components:
 
+* [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
 * [Callout](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Callout)
@@ -16,4 +17,3 @@ Components:
 * [Tab Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Tab-Group)
 * [Collection Summary](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Collection-Summary)
 * [Overlay Toggle Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Overlay-Toggle-Group)
-
