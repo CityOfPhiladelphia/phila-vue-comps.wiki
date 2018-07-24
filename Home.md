@@ -7,6 +7,7 @@ This repo contains a set of components originally created within the MapBoard re
 Components:
 
 * [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
+* [TopicSet](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicSet)
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
 * [Callout](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Callout)
