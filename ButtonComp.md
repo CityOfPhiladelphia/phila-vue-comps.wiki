@@ -1,7 +1,7 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)
 
 ### Button
-![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Button.JPG)
+![](https://s3.amazonaws.com/mapboard-images/TopicPanel/ButtonComp.JPG)
 
 Puts a button on the page.
 
