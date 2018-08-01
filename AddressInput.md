@@ -5,7 +5,7 @@
 
 Examples:
 
-This is how the AddressInput component is placed in Appboard:
+This is how the AddressInput Vue component is placed in an application or framework like Appboard:
 
     <div class="medium-12 input-container">
       <address-input :position="this.addressInputPosition"
@@ -19,7 +19,7 @@ This is how the AddressInput component is placed in Appboard:
       />
     </div>
 
-And this is how it is added into a config file for a site like Real Estate:
+And this is how it is added into a config file for a site that uses the Appboard Framework, like Real Estate:
 
     addressInput: {
       width: 515,
