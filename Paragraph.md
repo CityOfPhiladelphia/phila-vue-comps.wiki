@@ -7,7 +7,7 @@ Using the component "Paragraph" simply means placing a <p></p> on the page.
 
 You can control the p style using a style option.
 
-If you want to use other tags such as "<h4></h4>" or "<b></b>" inside of the paragraph, they can be added
+If you want to use other tags such as `<h4></h4>` or `<b></b>` inside of the paragraph, they can be added
 to the text in the slot - UNLESS you are using a transform on the value.  IF SO, add the
 tags you want to use as an array to the parameter "additionalTags" inside of slots.
 
