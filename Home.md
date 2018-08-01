@@ -10,6 +10,7 @@ Components:
 * [Topic Set](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicSet)
 * [Division](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Division)
 * [Paragraph](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Paragraph)
+* [ButtonComp](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/ButtonComp)
 * [Address Input](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressInput)
 * [Address Candidate List](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressCandidateList)
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)

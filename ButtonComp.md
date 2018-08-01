@@ -1,0 +1,27 @@
+### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)
+
+### Button
+![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Button.JPG)
+
+Puts a button on the page.
+
+Example:
+
+    {
+      type: 'division',
+      options: {
+        class: 'small-5',
+        style: 'display: inline-block; text-align: center; vertical-align: middle;',
+        components: [
+          {
+            type: 'button-comp',
+            options: {
+              class: 'full-width',
+            },
+            slots: {
+              text:'Pay Now'
+            }
+          },
+        ]
+      },
+    },
