@@ -20,6 +20,7 @@ Components:
 * [List](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/List)
 * [Horizontal Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table)
 * [Horizontal Table Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table-Group)
+* [Image](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Image)
 * [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table)
 * [Tab Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Tab-Group)
 * [Collection Summary](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Collection-Summary)
