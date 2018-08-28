@@ -30,7 +30,7 @@ If a developer uses Mapboard to create an app with only a topics panel, or if a 
 Note that some of these options are only used if the map is not included or hidden:
 
 |option|definition|only for topic panel|required?|
-|---|---|---|
+|---|---|---|---|
 |width|sets the width|true|no, default is 350px|
 |position|sets the position, options are left, right, center|true|no, default is right|
 |autocompleteEnabled|turns on autocomplete|false|no, default is false|
