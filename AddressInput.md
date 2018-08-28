@@ -1,11 +1,14 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)
 
 ### Address Input
-![](https://s3.amazonaws.com/mapboard-images/TopicPanel/AddressInput_02.JPG)
 
-Examples:
+A phila-vue-comps AddressInput is a component that can be added to an app, adjacent to a 'topics panel'.
 
-This is how the AddressInput Vue component is placed in an application or framework like Appboard:
+![](https://s3.amazonaws.com/mapboard-images/TopicPanel/AddressInput_03.JPG)
+
+### In a Vue template
+
+This is how the AddressInput Vue component is placed in an application or framework like Mapboard:
 
     <div class="medium-12 input-container">
       <address-input :position="this.addressInputPosition"
@@ -19,11 +22,26 @@ This is how the AddressInput Vue component is placed in an application or framew
       />
     </div>
 
-And this is how it is added into a config file for a site that uses the Appboard Framework, like Real Estate:
+### In a Mapboard config file
+
+If a developer uses Mapboard to create an app with only a topics panel, or if a users clicks the [FullScreenTopicsToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/FullScreenTopicsToggleTab), the addressInput is placed in the topics panel.
+
+Note that some of these options are only used if the map is not included or hidden:
+
+|option|definition|only for topic panel|required?|
+|---|---|---|
+|width|sets the width|true|no, default is 350px|
+|position|sets the position, options are left, right, center|true|no, default is right|
+|autocompleteEnabled|turns on autocomplete|false|no, default is false|
+|autocompleteMax|if autocomplete is turned on, sets max number of suggestions|false|no|
+|placeholder|sets the placeholder text|false|no, default is "Search the map"|
+
+Example:
 
     addressInput: {
-      width: 515,
+      width: 415,
       position: 'right',
-      autocompleteEnabled: true,
-      placeholder: 'Search by 9-digit OPA property # or property address',
+      autocompleteEnabled: false,
+      autocompleteMax: 15,
+      placeholder: 'Search the map',
     },
