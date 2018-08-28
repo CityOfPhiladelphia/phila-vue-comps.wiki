@@ -16,6 +16,7 @@ Components:
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
 * [Callout](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Callout)
+* [FullScreenTopicsToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/FullScreenTopicsToggleTab)
 * [List](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/List)
 * [Horizontal Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table)
 * [Horizontal Table Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table-Group)
