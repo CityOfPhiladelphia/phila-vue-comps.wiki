@@ -1,4 +1,5 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)
+### [Back to Mapboard Topic Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
 ### Tab Group
 
@@ -6,26 +7,26 @@
 
 Example:
 
-        {
-          type: 'tab-group',
-          options: {
-            getKey: function(item) {
-              return item.properties.OBJECTID;
-            },
-            getTitle: function(item) {
-              return item.properties.MAPREG;
-            },
-            // components for the content pane.
-            components: [
-              {
-                type: 'vertical-table',
-                options: { ...
+    {
+      type: 'tab-group',
+      options: {
+        getKey: function(item) {
+          return item.properties.OBJECTID;
+        },
+        getTitle: function(item) {
+          return item.properties.MAPREG;
+        },
+        // components for the content pane.
+        components: [
+          {
+            type: 'vertical-table',
+            options: { ...
 
-         ... ] // end parcel tab content comps
-          }, // end parcel tab options
-          slots: {
-            items: function(state) {
-              return state.dorParcels.data;
-            }
-          }
+     ... ] // end parcel tab content comps
+      }, // end parcel tab options
+      slots: {
+        items: function(state) {
+          return state.dorParcels.data;
         }
+      }
+    }

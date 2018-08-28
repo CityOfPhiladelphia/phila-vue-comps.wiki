@@ -1,4 +1,5 @@
 ### [Back To Home](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki)
+### [Back to Mapboard Topic Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
 ### Overlay Toggle Group
 
@@ -6,17 +7,17 @@
 
 Example:
 
-        {
-          type: 'overlay-toggle-group',
-          options: {
-            getKey: function(item) {
-              return item.properties.RECMAP;
-            },
-          },
-          slots: {
-            title: 'Registry Maps',
-            items: function(state) {
-              return state.sources.regmaps.data;
-            }
-          }
+    {
+      type: 'overlay-toggle-group',
+      options: {
+        getKey: function(item) {
+          return item.properties.RECMAP;
+        },
+      },
+      slots: {
+        title: 'Registry Maps',
+        items: function(state) {
+          return state.sources.regmaps.data;
         }
+      }
+    }
