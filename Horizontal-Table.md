@@ -2,7 +2,8 @@
 ### [Back to Mapboard Topic Panel wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/Mapboard-Topic-Panel)
 
 ### Horizontal Table
-A horizontal table will include a row for each record of a dataset.
+
+A horizontal table will include a row for each record of a dataset.  The fields must be fields of the records in the state.
 
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/horizontalTable_2.JPG)
 
