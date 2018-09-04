@@ -7,6 +7,7 @@ A horizontal table will include a row for each record of a dataset.
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/horizontalTable_2.JPG)
 
 options:
+
 |option|description or example|
 |---|---|
 |id||
@@ -17,6 +18,7 @@ options:
 |sort||
 
 slots:
+
 |slot|description or example|
 |---|---|
 |title||
