@@ -12,6 +12,7 @@ options:
 |option|description or example|
 |---|---|
 |nullValue||
+|externalLink||
 
 slots:
 
