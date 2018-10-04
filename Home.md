@@ -20,8 +20,8 @@ Since each component in the library can therefore be relied upon to include thes
 
 Many pages of this wiki provides 2 sets of instructions, for both of 2 hypothetical circumstances:
 
-1. You are writing an application using Vue.js and want to include the component within a Vue template.
-2. You are using a library like [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki) which imports this library, and allows you to include the components by writing a config file.
+1. You are writing an application using Vue.js and want to include the component within a Vue template.  These sections are preceded by the heading "In a Vue template:".
+2. You are using a library like [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki) which imports this library, and allows you to include the components by writing a config file.  These sections are preceded by the heading "In a Mapboard config file:".
 
 
 ## Components
