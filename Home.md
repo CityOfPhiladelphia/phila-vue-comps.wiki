@@ -23,6 +23,15 @@ Many pages of this wiki provides 2 sets of instructions, for both of 2 hypotheti
 1. You are writing an application using Vue.js and want to include the component within a Vue template.  These sections are preceded by the heading "In a Vue template:".
 2. You are using a library like [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki) which imports this library, and allows you to include the components by writing a config file.  These sections are preceded by the heading "In a Mapboard config file:".
 
+## "Topic"-related Components
+
+The components in this library were originally in the library [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki), and they were required to be within [Topics](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic).  This is no longer true, but currently there are legacy idiosyncracies about how components work (which should be removed), related to Topics, in all components.  The 4 Topic-related components are included first here in the wiki, so that anything related to Topics in the following components can be assumed to be understood.
+
+* [TopicComponent](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponent)
+* [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
+* [Topic Set](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicSet)
+* [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup)
+
 
 ## Components
 
@@ -50,10 +59,3 @@ Many pages of this wiki provides 2 sets of instructions, for both of 2 hypotheti
 * [SpanComp](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/SpanComp)
 * [Tab Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Tab-Group)
 * [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table)
-
-## "Topic"-related Components
-
-* [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
-* [Topic Set](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicSet)
-* [TopicComponent](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponent)
-* [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup)
