@@ -31,6 +31,43 @@ Any component will automatically have objects in their props called "slots", "op
                :key="getCompKey(key, compIndex)"
     />
 
+### evaluateSlot()
+
+If a component will display (or somehow otherwise require) data from the state or from an item, this information cannot be provided to the component until the app is running and the data has been retrieved.
+
+In such a case, instead of passing a value to the component as an option, you can pass a function to the component as a slot.
+
+Any component can, in the place of a value, place "evaluateSlot(slots.value)"
+
+For instance, the template for Badge looks like this:
+
+    <div class="mb-badge panel center">
+      <div class="mb-badge-header" :style="style">
+        {{ evaluateSlot(slots.title) }}
+      </div>
+      <div class="mb-badge-body">
+        <h1>{{ evaluateSlot(slots.value) }}</h1>
+        <strong>{{ evaluateSlot(slots.description) }}</strong>
+      </div>
+    </div>
+
+The config for a badge could therefore look like this:
+
+    {
+     type: 'badge',
+     slots: {
+       title: 'Vacancy',
+       value: function(state) {
+         return state.sources.vacancy.status;
+       },
+        description: function(state) {
+          var code = state.geocode.data.properties.zoning;
+          return ZONING_CODE_MAP[code];
+        },
+     }
+    },
+
+The functions provided for "value" and "description" are passed directly into the evaluateSlot() function, which, when it runs has access to the contemporary app state.
 
 ### In a Mapboard config file
 
