@@ -10,3 +10,7 @@ All components have the mixin "TopicComponent" which adds a set of props to each
 * slots
 * options
 * item
+
+It also adds the function evaluateSlot() to each component in the library.
+
+By mixing this into all components, all templates, functions, computeds, and other things in the components can fairly uniformly be written to use these props and the evaluateSlot() function.
