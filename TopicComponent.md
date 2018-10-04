@@ -7,9 +7,11 @@ NOTE: this component type should be renamed now that we have made being included
 
 All components have the mixin "TopicComponent" which adds a set of props to each of them:
 
-* slots
-* options
-* item
+|prop|definition or description|
+|---|---|
+|slots||
+|options||
+|item||
 
 It also adds the function evaluateSlot() to each component in the library.
 
@@ -22,7 +24,7 @@ Any component will automatically have a "slots", "options", and "item" object.  
 
 ### In a Mapboard config file
 
-This allows you to include "slots", "options", and "item" parameters in a component in a config:
+This allows you to include "slots", "options", and "item" parameters in a component in a config.  For instance, to add text to a callout, create a slots object, and create a parameter called "text" inside of the slots:
 
     components: [
       {
