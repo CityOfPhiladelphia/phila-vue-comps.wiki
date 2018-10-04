@@ -9,6 +9,15 @@ A TopicComponentGroup makes it so that when a user of [Mapboard](https://github.
 
 It also allows you to put components inside of other components using a config file.
 
+It includes the following props:
+
+|prop|definition or description|
+|---|---|
+|topicComponents||
+|item||
+|filterData||
+
+
 ### In the Mapboard Topic panel
 
 All components of the Topic Panel of Mapboard are included because the Topic Panel template includes the following TopicComponentGroup:
