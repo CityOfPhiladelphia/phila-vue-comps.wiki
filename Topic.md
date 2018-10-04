@@ -15,7 +15,7 @@ An "open" Topic looks like this:
 
 In a [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki)-based app, Topics are written into a config, as in this description of a [Topics Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/topics).
 
-These Topics are then created for each topic in the config, when you include a [TopicSet](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicSet) component in your (main.js)[https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js]:
+These Topics are then created for each topic in the config, when you include a [TopicSet](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicSet) component in your [main.js](https://github.com/CityOfPhiladelphia/mapboard/wiki/main.js):
 
     components: [
       {
