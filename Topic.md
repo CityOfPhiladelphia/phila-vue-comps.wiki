@@ -13,4 +13,6 @@ An "open" Topic looks like this:
 
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Topic_02.JPG)
 
-In a Mapboard-based app, Topics are written into a config, as in this description of [Topics Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/topics).
+In a [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki)-based app, Topics are written into a config, as in this description of a [Topics Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/topics).
+
+These Topic components are then created for each topic in the config.
