@@ -28,6 +28,8 @@ slots:
 |title||
 |items||
 
+NOTE: externalLink should be a slot, not an option because it requires calling "evaluateSlot"
+
 ### In a Mapboard config file
 
 Example:

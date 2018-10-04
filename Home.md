@@ -29,6 +29,11 @@ phila-vue-comps (stands for Philadelphia vue components) is a library of vue com
 * [Slider](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Slider)
 * [SpanComp](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/SpanComp)
 * [Tab Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Tab-Group)
+* [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table)
+
+## "Topic"-related Components
+
 * [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)
 * [Topic Set](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicSet)
-* [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table)
+* [TopicComponent](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponent)
+* [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup)
