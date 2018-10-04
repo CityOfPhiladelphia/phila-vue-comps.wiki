@@ -5,6 +5,12 @@
 
 Topics are a division of the app that holds a [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup), which is all of the components that are included in that division.
 
+A set of "closed" Topics look like this:
+
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Topic_01.JPG)
 
+An "open" Topic looks like this:
+
 ![](https://s3.amazonaws.com/mapboard-images/TopicPanel/Topic_02.JPG)
+
+In a Mapboard-based app, Topics are written into a config, as in this description of [Topics Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/topics).
