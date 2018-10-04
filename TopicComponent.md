@@ -14,3 +14,22 @@ All components have the mixin "TopicComponent" which adds a set of props to each
 It also adds the function evaluateSlot() to each component in the library.
 
 By mixing this into all components, all templates, functions, computeds, and other things in the components can fairly uniformly be written to use these props and the evaluateSlot() function.
+
+
+### In other topicComponents
+
+Any component will automatically have a "slots", "options", and "item" object.  If the component was included as part of a [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup), these objects will be full of values from a config file.
+
+### In a Mapboard config file
+
+This allows you to include "slots", "options", and "item" parameters in a component in a config:
+
+    components: [
+      {
+        type: 'callout',
+        slots: {
+          text: '\
+            Property assessment and sale information for this address. Source: Office of Property Assessments (OPA). OPA was formerly a part of the Bureau of Revision of Taxes (BRT) and some City records may still use that name.\
+          '
+        }
+      },
