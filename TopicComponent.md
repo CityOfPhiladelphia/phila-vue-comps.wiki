@@ -20,7 +20,9 @@ By mixing this into all components, all templates, functions, computeds, and oth
 
 ### In other components
 
-Any component will automatically have objects in their props called "slots", "options", and "item".  If the component was included as part of a [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup), these props objects will be filled out with the values provided to the TopicComponentGroup, because the TopicComponentGroup template includes the following:
+Because this is mixed in, any component will automatically have objects in their props called "slots", "options", and "item".
+
+If the component was included as part of a [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup), these props objects will be filled out with the values provided to the TopicComponentGroup, because the TopicComponentGroup template includes the following:
 
     <component v-for="(comp, compIndex) in topicComponents"
                :is="comp.type"
@@ -33,7 +35,7 @@ Any component will automatically have objects in their props called "slots", "op
 
 ### In a Mapboard config file
 
-This allows you to include "slots", "options", and "item" parameters in a component in a config.  For instance, to add text to a callout, create a slots object, and create a parameter called "text" inside of the slots:
+When you create an array of components in a config file, you can include objects as "slots", "options", and "item" parameters of any component, and they will become the props of the component.  For instance, to add text to a callout, create a slots object, and create a parameter called "text" inside of the slots:
 
     components: [
       {
@@ -55,30 +57,30 @@ Any component can, in the place of a value, place "evaluateSlot(slots.value)"
 
 For instance, the template for Badge looks like this:
 
-          <div class="mb-badge panel center">
-            <div class="mb-badge-header" :style="style">
-              {{ evaluateSlot(slots.title) }}
-            </div>
-            <div class="mb-badge-body">
-              <h1>{{ evaluateSlot(slots.value) }}</h1>
-              <strong>{{ evaluateSlot(slots.description) }}</strong>
-            </div>
-          </div>
+    <div class="mb-badge panel center">
+      <div class="mb-badge-header" :style="style">
+        {{ evaluateSlot(slots.title) }}
+      </div>
+      <div class="mb-badge-body">
+        <h1>{{ evaluateSlot(slots.value) }}</h1>
+        <strong>{{ evaluateSlot(slots.description) }}</strong>
+      </div>
+    </div>
 
 The config for a badge could therefore look like this:
 
-          {
-           type: 'badge',
-           slots: {
-             title: 'Vacancy',
-             value: function(state) {
-               return state.sources.vacancy.status;
-             },
-              description: function(state) {
-                var code = state.geocode.data.properties.zoning;
-                return ZONING_CODE_MAP[code];
-              },
-           }
-          },
+    {
+     type: 'badge',
+     slots: {
+       title: 'Vacancy',
+       value: function(state) {
+         return state.sources.vacancy.status;
+       },
+        description: function(state) {
+          var code = state.geocode.data.properties.zoning;
+          return ZONING_CODE_MAP[code];
+        },
+     }
+    },
 
 The functions provided for "value" and "description" are passed directly into the evaluateSlot() function, which, when it runs has access to the contemporary app state.
