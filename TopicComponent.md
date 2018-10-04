@@ -5,7 +5,7 @@
 
 NOTE: this component type should be renamed now that we have made being included in a topic optional for any component. This is [issue 5](https://github.com/CityOfPhiladelphia/phila-vue-comps/issues/5).
 
-Right now all components have the mixin "TopicComponent" which adds a set of props to each of them:
+All components have the mixin "TopicComponent" which adds a set of props to each of them:
 
 * slots
 * options

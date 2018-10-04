@@ -4,6 +4,19 @@
 
 phila-vue-comps (stands for Philadelphia vue components) is a library of vue components which can be used in any vue project.  Some of these are generic HTML components, wrapped in vue components.  Many of these components wrap specific components from the [City of Philadelphia Digital Standards](https://standards.phila.gov/guidelines/design-development/components/) so that they can be used with vue.
 
+## Overview
+
+Components in this library are designed to allow you to create app elements without writing any HTML, and only having to include minimal instructions for the style, options, and data needed by the element.
+
+The mixin [TopicComponent](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponent) is included in each component.  (NOTE, this mixin should be renamed, so that the [Topic](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic) component is not implied to be required); it includes in every component a common set of props:
+
+* slots
+* options
+* item
+
+Since each component in the library can therefore be relied upon to include these props, all html, computeds, functions, and other things in each component have a fairly uniform way of being written.
+
+
 ## Components
 
 * [Address Input](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressInput)
