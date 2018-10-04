@@ -18,9 +18,19 @@ It also adds the function evaluateSlot() to each component in the library.
 By mixing this into all components, all templates, functions, computeds, and other things in the components can fairly uniformly be written to use these props and the evaluateSlot() function.
 
 
-### In other topicComponents
+### In other components
 
-Any component will automatically have a "slots", "options", and "item" object.  If the component was included as part of a [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup), these objects will be full of values from a config file.
+Any component will automatically have objects in their props called "slots", "options", and "item".  If the component was included as part of a [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup), these props objects will be filled out with the values provided to the TopicComponentGroup, because the TopicComponentGroup template includes the following:
+
+    <component v-for="(comp, compIndex) in topicComponents"
+               :is="comp.type"
+               class="topic-component"
+               :slots="comp.slots"
+               :options="comp.options"
+               :item="item"
+               :key="getCompKey(key, compIndex)"
+    />
+
 
 ### In a Mapboard config file
 
