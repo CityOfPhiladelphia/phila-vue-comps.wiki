@@ -4,6 +4,10 @@
 
 phila-vue-comps (stands for Philadelphia vue components) is a library of vue components which can be used in any vue project.  Some of these are generic HTML components, wrapped in vue components.  Many of these components wrap specific components from the [City of Philadelphia Digital Standards](https://standards.phila.gov/guidelines/design-development/components/) so that they can be used with vue.
 
+## Example
+
+An example app exists [here](http://pvc-example-app.s3-website-us-east-1.amazonaws.com/).
+
 ## Overview
 
 Components in this library are designed to allow you to create app elements without writing any HTML, and only having to include minimal instructions for the style, options, and data needed by the element.
