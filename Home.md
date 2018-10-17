@@ -52,6 +52,7 @@ The 4 Topic-related components are included first here in the wiki, so that anyt
 * [Collection Summary](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Collection-Summary)
 * [Division](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Division)
 * [ePayForm](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/ePayForm)
+* [ExternalLink](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/ExternalLink)
 * [FullScreenTopicsToggleTab](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/FullScreenTopicsToggleTab)
 * [Greeting](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Greeting)
 * [Horizontal Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Horizontal-Table)
