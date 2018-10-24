@@ -16,7 +16,7 @@ In a project that USES pvc, you would:
 
 * In package.json add the dependency "@cityofphiladelphia/phila-vue-comps": "1.0.8", or in index.html add:
 
-    <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.8/dist/phila-vue-comps.js></script>
+        <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.8/dist/phila-vue-comps.js></script>
 
 * Initiate the Vue instance and Vuex store, import the phila-vue-comps package, and use individual .vue components from it
 
