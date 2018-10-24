@@ -3,9 +3,9 @@
 
 ### Any Header
 
-You can use this in a vue framework project that will be configured with another file.
+If building an app from a config file, this component allows the user to add any header tag.  It wraps text you input to it with an <h1>, <h2>, <h3>... tag.
 
-For instance it is used in Mapboard's TopicPanel.vue, in the address header, so that you can add another line beneath the address:
+You can use this in a vue framework project that will be configured with another file. For instance it is used in Mapboard's TopicPanel.vue, in the address header, so that you can add another line beneath the address:
 
     <any-header v-if="this.addressHeaderAdditionalInfo"
                 :options="this.addressHeaderAdditionalHeaderOptions"
