@@ -66,3 +66,7 @@ The 4 Topic-related components are included first here in the wiki, so that anyt
 * [SpanComp](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/SpanComp)
 * [Tab Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Tab-Group)
 * [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table)
+
+## The Store
+
+Instructions for using the PVC Store are [here](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Store)
