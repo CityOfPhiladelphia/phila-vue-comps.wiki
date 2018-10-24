@@ -37,7 +37,7 @@ Write a store object with a state, and/or getters, and/or mutations, for example
 
 Then use the function mergeDeep to merge your store into the one
 
-    let mergeStore = mergeDeep(pcdStore.store, mb);
+    let mergeStore = mergeDeep(pvcStore.store, mb);
     return new Vuex.Store({
       state: mergeStore.state,
       getters: mergeStore.getters,
