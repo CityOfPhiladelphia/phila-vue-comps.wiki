@@ -12,7 +12,7 @@ pvc is basically just an unordered list of ~30 MOSTLY unrelated .vue files. It a
   * generate-billing-xml.js
   * unique-id.js
 
-In a project that USES phila-vue-comps, you would:
+In a project that USES pvc, you would:
 * In package.json add the dependency "@cityofphiladelphia/phila-vue-comps": "1.0.8", or in index.html add:
 
     <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.8/dist/phila-vue-comps.js></script>
