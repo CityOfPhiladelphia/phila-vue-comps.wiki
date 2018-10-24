@@ -16,13 +16,13 @@ In a project that USES phila-vue-comps, you would:
 * In package.json add the dependency "@cityofphiladelphia/phila-vue-comps": "1.0.8", or in index.html add:
 
     <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.8/dist/phila-vue-comps.js></script>
-    
+
 * Initiate the Vue instance and Vuex store, import the phila-vue-comps package, and use individual .vue components from it
 
 
 ## Example
 
-An example app exists [here](http://pvc-example-app.s3-website-us-east-1.amazonaws.com/).
+An example project exists at [pvc-example-app](https://github.com/CityOfPhiladelphia/pvc-example-app) and a live example app exists [here](http://pvc-example-app.s3-website-us-east-1.amazonaws.com/).
 
 ## Overview
 
