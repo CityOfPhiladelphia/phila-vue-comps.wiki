@@ -3,4 +3,6 @@
 
 ### ExternalLink
 
-These are currently handled differently for Horizontal Tables, Vertical Tables, and other Components.  That has to be fixed.
+You can
+
+These are currently handled differently for Horizontal Tables, Vertical Tables, and other Components.

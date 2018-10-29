@@ -13,6 +13,7 @@ options:
 |---|---|
 |nullValue||
 |externalLink||
+|dataSources|an optional array array of dataSources that the table will wait for for rendering|
 
 slots:
 
