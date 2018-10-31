@@ -16,7 +16,15 @@ options:
 |limit||
 |dataSources|an optional array array of dataSources that the table will wait for for rendering|
 |defaultIncrement||
-|showAllRowsOnFirstClick||
+|showAllRowsOnFirstClick|    
+  {
+    type: 'horizontal-table',
+    options: {
+      topicKey: 'permits',
+      id: 'liPermits',
+      limit: 5
+    }
+  }|
 |showOnlyIfData||
 |fields||
 |sort||
