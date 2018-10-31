@@ -24,7 +24,8 @@ options:
       id: 'liPermits',
       limit: 5
     }
-  }|
+  }
+|
 |showOnlyIfData||
 |fields||
 |sort||
