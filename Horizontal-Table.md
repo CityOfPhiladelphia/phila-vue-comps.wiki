@@ -18,7 +18,7 @@ options:
 |defaultIncrement||
 |showAllRowsOnFirstClick||
 |showOnlyIfData||
-|fields||
+|fields|[Fields](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Fields)|
 |sort||
 |externalLink|[External Links](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/ExternalLink)|
 |mapOverlay|[Map Overlay Docs](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/MapOverlay)|
