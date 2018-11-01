@@ -13,7 +13,7 @@ options:
 |---|---|
 |topicKey||
 |id||
-|limit|Numeric <br>Note: Must be used with sort to limit by order. Otherwise results will be random.|
+|limit|_Numeric_ Note: Must be used with sort to limit by order. Otherwise results will be random.|
 |dataSources|an optional array array of dataSources that the table will wait for for rendering|
 |defaultIncrement||
 |showAllRowsOnFirstClick||
