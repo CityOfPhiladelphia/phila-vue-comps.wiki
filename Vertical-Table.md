@@ -20,7 +20,7 @@ slots:
 |slot|description or example|
 |---|---|
 |title|Creates title above table. Ex: <br> <code>title: 'Environmental Hazards and Resources </code>|
-|fields|[Fields](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Fields)|
+|fields|[Fields](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Fields) (property under 'slots')|
 
 fields:
 
