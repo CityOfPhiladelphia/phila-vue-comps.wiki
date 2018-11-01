@@ -16,11 +16,11 @@ options:
 |limit||
 |dataSources|an optional array array of dataSources that the table will wait for for rendering|
 |defaultIncrement||
-|showAllRowsOnFirstClick|[1][2][3][4][5][6]|
+|showAllRowsOnFirstClick||
 |showOnlyIfData||
 |fields||
 |sort||
-|externalLink|{<br>&nbsp;label: 'Description',<br><tab>    value: function(state, item){<br><tab>    <tab>    return item.permitdescription<br><tab>    }<br>}|
+|externalLink||
 
 
 slots:
