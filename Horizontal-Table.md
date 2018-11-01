@@ -21,7 +21,7 @@ options:
 |fields||
 |sort||
 |externalLink|[External Links](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)|
-|mapOverlay|[External Links](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)|
+|mapOverlay|[Map Overlay Docs](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/HorizontalTabe/MapOverlay)|
 
 
 slots:
