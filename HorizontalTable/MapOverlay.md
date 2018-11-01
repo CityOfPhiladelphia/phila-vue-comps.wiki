@@ -5,6 +5,7 @@
 
 
 
+MapOverlay allows for the capability to show points from multiple horizontal tables, each with different marker options specified, including icons from font awesome. Icons will highlight along with their corresponding table row and vice versa.
 
 A horizontal table will include a row for each record of a dataset.  The fields must be fields of the records in the state.
 
@@ -18,21 +19,29 @@ options:
 |style||
 |hoverStyle||
 
+marker:
+
+|option|description or example|
+|---|---|
+|circle| Uses [circleMarker]https://leafletjs.com/reference-1.3.4.html#circlemarker from leaflet|
+|vector| Uses [divIcon](https://leafletjs.com/reference-1.3.4.html#divicon) from leaflet |
+
+
 style:
 
-|slot|description or example|
-|---|---|
-|fa||
-|prefix||
-|size||
-|radius||
-|fillColor||
-|color||
-|weight||
-|opacity||
-|fillOpacity||
+|slot|marker|description or example|
+|---|---|---|
+|fa|vector|[Fontawesome](https://fontawesome.com/icons?d=gallery) icon|
+|prefix||prefix for fontawesome from fa |
+|size|circle, vector| Numeric |
+|radius|circle||
+|fillColor|circle, vector||
+|color|circle, vector||
+|weight|circle||
+|opacity|circle, vector||
+|fillOpacity|circle||
 
-hoverStyle: Inherited from style.
+hoverStyle: Same properties as style for mouse over.
 
 
 
