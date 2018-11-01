@@ -20,7 +20,7 @@ options:
 |showOnlyIfData||
 |fields||
 |sort||
-|externalLink|<code>{<br>&nbsp;label: 'Description',<br><tab>value: function(state, item){<br><tab><tab>return item.permitdescription<br><tab>}<br>}</code>|
+|externalLink|{<br>&nbsp;label: 'Description',<br><tab>value: function(state, item){<br><tab><tab>return item.permitdescription<br><tab>}<br>}|
 
 
 slots:
