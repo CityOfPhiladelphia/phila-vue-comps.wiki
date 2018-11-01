@@ -20,7 +20,8 @@ options:
 |showOnlyIfData||
 |fields||
 |sort||
-|externalLink||
+|externalLink|[External Links](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)|
+|mapOverlay|[External Links](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)|
 
 
 slots:
