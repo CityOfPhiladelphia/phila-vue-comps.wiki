@@ -16,19 +16,22 @@ options:
 |limit||
 |dataSources|an optional array array of dataSources that the table will wait for for rendering|
 |defaultIncrement||
-|showAllRowsOnFirstClick| <code>   
-  {
-    type: 'horizontal-table',
-    options: {
-      topicKey: 'permits',
-      id: 'liPermits',
-      limit: 5
-    }
-  }<code>|
+|showAllRowsOnFirstClick|[1][2][3][4][5][6]|
 |showOnlyIfData||
 |fields||
 |sort||
 |externalLink||
+
+
+[1]: {
+[2]:<br>   label: 'ID',
+[3]:<br>   value: function(state, item){
+[4]:<br>     return "<a target=_blank' href='//li.phila.gov/#details?entity=permits&eid="+item.permitnumber+"&key="+item.addresskey+"&address="+item.address+"'>"+item.permitnumber+" <i class='fa fa-external-link'></i></a>"
+[5]:<br>   }
+[6]:<br> }
+
+
+
 
 slots:
 
