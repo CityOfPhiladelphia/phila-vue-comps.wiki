@@ -40,6 +40,7 @@ hoverStyle: Inherited from style.
 
 Example:
 
+```
   mapOverlay: {
     marker: 'vector',
     style: {
@@ -66,3 +67,5 @@ Example:
       fillOpacity: 1.0
     }
   },
+
+  ```
