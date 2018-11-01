@@ -20,15 +20,7 @@ options:
 |showOnlyIfData||
 |fields||
 |sort||
-|externalLink|\
-{\
-  label: 'ID',\
-  value: function(state, item){\
-    return "<a target=_blank' href='//li.phila.gov/#details?entity=permits&eid="+item.permitnumber+"&key="+item.addresskey+"&address="+item.address+"'>"+item.permitnumber+" <i class='fa fa-external-link'></i></a>"\
-  }\
-}|
-
-
+|externalLink|{<br>&nbsp;label: 'Description',<br>&nbsp;value: function(state, item){<br>&nbsp;&nbsp;return item.permitdescription<br>&nbsp;}<br>}|
 
 
 slots:
