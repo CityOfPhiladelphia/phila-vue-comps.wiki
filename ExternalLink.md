@@ -3,6 +3,20 @@
 
 ### ExternalLink
 
-You can
 
-These are currently handled differently for Horizontal Tables, Vertical Tables, and other Components.
+
+Example:
+
+```
+externalLink: {
+  forceShow: true,
+  action: function() {
+    return 'See a list of all RCOs in the city [PDF]';
+  },
+  name: '',
+  href: function(state) {
+    return '//www.phila.gov/CityPlanning/projectreviews/RCO%20Related/List_of_RCOs.pdf';
+  }
+}
+
+```
