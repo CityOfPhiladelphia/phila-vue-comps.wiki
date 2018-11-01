@@ -14,57 +14,55 @@ options:
 
 |option|description or example|
 |---|---|
-|topicKey||
-|id||
-|limit||
-|dataSources|an optional array array of dataSources that the table will wait for for rendering|
-|defaultIncrement||
-|showAllRowsOnFirstClick||
-|showOnlyIfData||
-|fields||
-|sort||
-|externalLink|[External Links](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Topic)|
-|mapOverlay|[Map Overlay Docs](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/HorizontalTable/MapOverlay)|
+|marker||
+|style||
+|hoverStyle||
 
-
-slots:
+style:
 
 |slot|description or example|
 |---|---|
-|title||
-|items||
+|fa||
+|prefix||
+|size||
+|radius||
+|fillColor||
+|color||
+|weight||
+|opacity||
+|fillOpacity||
 
-NOTE: externalLink should be a slot, not an option because it requires calling "evaluateSlot"
+hoverStyle: Inherited from style.
+
+
 
 ### In a Mapboard config file
 
 Example:
 
-
-
-mapOverlay: {
-  marker: 'vector',
-  style: {
-    fa: 'bicycle',
-    prefix: 'fas',
-    size: 2,
-    radius: 6,
-    fillColor: 'red',
-    // fillColor: '#ff3f3f',
-    color: '#ff0000',
-    weight: 1,
-    opacity: 1,
-    fillOpacity: 1.0
+  mapOverlay: {
+    marker: 'vector',
+    style: {
+      fa: 'bicycle',
+      prefix: 'fas',
+      size: 2,
+      radius: 6,
+      fillColor: 'red',
+      // fillColor: '#ff3f3f',
+      color: '#ff0000',
+      weight: 1,
+      opacity: 1,
+      fillOpacity: 1.0
+    },
+    hoverStyle: {
+      fa: 'bicycle',
+      prefix: 'fas',
+      size: 3,
+      radius: 6,
+      fillColor: 'orange',
+      color: '#ff0000',
+      weight: 1,
+      opacity: 1,
+      fillOpacity: 1.0
+    }
   },
-  hoverStyle: {
-    fa: 'bicycle',
-    prefix: 'fas',
-    size: 3,
-    radius: 6,
-    fillColor: 'orange',
-    color: '#ff0000',
-    weight: 1,
-    opacity: 1,
-    fillOpacity: 1.0
-  }
-},
