@@ -20,7 +20,7 @@ options:
 |showOnlyIfData||
 |fields|[Fields](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Fields) (property within 'slots')|
 |filters|[Filters](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Filters)|
-|sort||
+|sort|[Sort](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Sort)|
 |externalLink|[External Links](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/ExternalLink)|
 |mapOverlay|[Map Overlay Docs](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/MapOverlay)|
 
