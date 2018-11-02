@@ -23,7 +23,7 @@ Examples:
 }
 ```
 
-### Option of a Compnent
+### Option of a Component
 
 ```
 externalLink: {
