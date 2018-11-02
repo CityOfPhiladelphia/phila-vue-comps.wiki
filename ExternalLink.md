@@ -3,13 +3,30 @@
 
 ### ExternalLink
 
+External links can either be a standalone component within a topic, or added as an option to an existing component (i.e. -  Horizontal Table, Callout, Badge, etc).
+
+Examples:
+
+### As a Component
 
 
-Example:
+```
+{
+  type: 'external-link',
+  options:{
+    data: 'See more at Vacancy Property Viewer',
+    href: function() {
+
+      return '//phl.maps.arcgis.com/apps/webappviewer/index.html?id=64ac160773d04952bc17ad895cc00680';
+    }
+  }
+}
+```
+
+### Option of a Compnent
 
 ```
 externalLink: {
-  forceShow: true,
   action: function() {
     return 'See a list of all RCOs in the city [PDF]';
   },
