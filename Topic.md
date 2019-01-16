@@ -55,7 +55,7 @@ These Topics are then created for each topic in the config, when you include a [
 The components that you put into the config will be created/mounted when the topic is opened, because of the [TopicComponentGroup](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/TopicComponentGroup) in the Topic template.
 
 |option|definition|required?|
-|---|---|---|---|
+|---|---|---|
 |key|a key for the topic|yes|
 |icon|a font-awesome icon, which has to be imported in main.js|no|
 |label|the topic name in the site|no|
