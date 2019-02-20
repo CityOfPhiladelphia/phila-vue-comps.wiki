@@ -14,11 +14,11 @@ pvc does not run code to initiate a Vue instance or Vuex store.  It is basically
 
 In a project that USES pvc, you would:
 
-* In package.json add the dependency "@cityofphiladelphia/phila-vue-comps": "1.0.15", or in index.html add:
+* In package.json add the dependency "@philly/vue-comps": "1.0.21", or in index.html add:
 
-        <script src=“//unpkg.com/@cityofphiladelphia/phila-vue-comps@1.0.15/dist/phila-vue-comps.js></script>
+        <script src=“//unpkg.com/@philly/vue-comps@1.0.21/dist/phila-vue-comps.js></script>
 
-* Initiate the Vue instance and Vuex store, import the phila-vue-comps package, and use individual .vue components from it
+* Initiate the Vue instance and Vuex store, import the @philly/vue-comps package, and use individual .vue components from it
 
 
 ## Example
