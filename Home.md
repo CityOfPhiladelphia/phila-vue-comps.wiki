@@ -1,6 +1,6 @@
 # Welcome to the phila-vue-comps (pvc) wiki!
 
-## What is phila-vue-comps (pvc)?
+## What is phila-vue-comps ([@philly/vue-comps](https://www.npmjs.com/package/@philly/vue-comps) in [npmjs.com](https://npmjs.com))?
 
 phila-vue-comps (pvc, stands for Philadelphia vue components) is a library of vue components which can be used in any vue project.  Some of these are generic HTML components, wrapped in vue components.  Many of these components wrap specific components from the [City of Philadelphia Digital Standards](https://standards.phila.gov/guidelines/design-development/components/) so that they can be used with vue.
 
