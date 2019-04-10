@@ -66,6 +66,7 @@ The 4 Topic-related components are included first here in the wiki, so that anyt
 * [ButtonComp](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/ButtonComp)
 * [Callout](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Callout)
 * [Checkbox](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Checkbox)
+* [Checkbox Set](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Checkbox-Set)
 * [Collection Summary](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Collection-Summary)
 * [Division](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Division)
 * [ePayForm](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/ePayForm)
