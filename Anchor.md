@@ -3,7 +3,7 @@
 
 ### Anchor
 
-This allows you to add an '<a>' tag from a config.
+This allows you to add an `<a>` tag from a config.
 
 Example:
 
