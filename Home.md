@@ -60,6 +60,7 @@ The 4 Topic-related components are included first here in the wiki, so that anyt
 
 * [Address Input](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressInput)
 * [Address Candidate List](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AddressCandidateList)
+* [Anchor](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Anchor)
 * [Any Header](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/AnyHeader)
 * [Badge](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge)
 * [Badge-Custom](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Badge-Custom)
@@ -80,6 +81,8 @@ The 4 Topic-related components are included first here in the wiki, so that anyt
 * [List](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/List)
 * [Overlay Toggle Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Overlay-Toggle-Group)
 * [Paragraph](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Paragraph)
+* [Popover](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Popover)
+* [PopoverLink](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/PopoverLink)
 * [Slider](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Slider)
 * [SpanComp](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/SpanComp)
 * [Tab Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Tab-Group)
