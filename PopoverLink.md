@@ -3,9 +3,10 @@
 
 ### Popover Link
 
-A Popover Link can be added anywhere (inside of other components, inside of table cells, etc.).  When clicked, they will cause a [Popover](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Popover to open.
+A Popover Link can be added anywhere (inside of other components, inside of table cells, etc.).  When clicked, they will cause a [Popover](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Popover) to open.
 
 Example:
+
     {
       type: 'PopoverLink',
       options: {
