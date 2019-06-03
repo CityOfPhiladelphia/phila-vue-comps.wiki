@@ -5,6 +5,21 @@
 
 A Popover Link can be added anywhere (inside of other components, inside of table cells, etc.).  When clicked, they will cause a [Popover](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Popover) to open.
 
+
+slots:
+
+|slot|description or example|
+|---|---|
+|value||
+|transforms||
+|nullValue||
+|popoverTransforms||
+|popoverNullValue||
+|popoverPreText||
+|popoverPostText||
+|shouldShowValue||
+
+
 Example:
 
     {
