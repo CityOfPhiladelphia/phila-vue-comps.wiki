@@ -8,11 +8,9 @@ Example:
 
     {
       type: 'badge',
-      options: {
-        titleBackground: '#58c04d'
-      },
       slots: {
         title: 'Base District',
+        titleBackground: '#58c04d',
         value: function(state) {
           return state.geocode.data.properties.zoning;
         },
