@@ -15,6 +15,7 @@ This is how the AddressInput Vue component is placed in an application or framew
       <address-input :position="this.addressInputPosition"
                      :widthFromConfig="this.addressInputWidth"
                      :placeholder="this.addressInputPlaceholder"
+                     @handle-search-form-submit="handleSearchFormSubmit"
       >
         <address-candidate-list v-if="this.addressAutocompleteEnabled"
                                 slot="address-candidates-slot"
@@ -22,6 +23,14 @@ This is how the AddressInput Vue component is placed in an application or framew
         />
       />
     </div>
+
+### The "handle-search-form-submit" Event
+
+There is a function in [@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch) which can be called by any component which uses the AddressInput component:
+
+    handleSearchFormSubmit(value) {
+      this.$controller.handleSearchFormSubmit(value);
+    }
 
 ### In a Mapboard config file
 

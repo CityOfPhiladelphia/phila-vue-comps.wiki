@@ -88,6 +88,20 @@ The 4 Topic-related components are included first here in the wiki, so that anyt
 * [Tab Group](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Tab-Group)
 * [Vertical Table](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Vertical-Table)
 
+## Event Emitting
+
+In order to separate this library from [@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch) (pvd), the components above are not inflexibly tied to pvd's methods.
+
+If a component emits an event, you can make it do anything.
+
+Many of the events of these components correspond to functions in pvd fairly closely (since the libraries were built together).
+
+If you are using @philly/vue-datafetch, you may be able to handle any event emitted by these components simply calling the a function in the pvd $controller:
+
+    handleSearchFormSubmit(value) {
+      this.$controller.handleSearchFormSubmit(value);
+    }
+
 ## The Store
 
 Instructions for using the PVC Store are [here](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Store)
