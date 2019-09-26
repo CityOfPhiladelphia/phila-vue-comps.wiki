@@ -34,6 +34,14 @@ slots:
 
 NOTE: externalLink should be a slot, not an option because it requires calling "evaluateSlot"
 
+### The "get-more-records" Event
+
+There is a function in [@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch) which can be called by any component which uses the HorizontalTable component:
+
+    getMoreRecords(value) {
+      this.$controller.getMoreRecords(value);
+    }
+
 ### In a Mapboard config file
 
 Example:

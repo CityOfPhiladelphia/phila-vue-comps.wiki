@@ -37,6 +37,14 @@ Topics should only be added as a set.  The phila-vue-comps component [TopicSet](
 
 Right now the only way to work with a topic set is to use a config.  This could be amended so that it uses a config if there is one, or the info could be written in another way.
 
+### The "handle-topic-header-click" Event
+
+There is a function in [@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch) which can be called by any component which uses the Topic component:
+
+    handleTopicHeaderClick(nextTopic) {
+      this.$controller.handleTopicHeaderClick(nextTopic);
+    }
+
 ### In a Mapboard config file
 
 In a [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki)-based app, Topics are written into a config, as in this description of a [Topics Configuration](https://github.com/CityOfPhiladelphia/mapboard/wiki/topics).
