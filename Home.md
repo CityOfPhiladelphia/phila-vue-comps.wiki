@@ -1,6 +1,6 @@
 # Welcome to the phila-vue-comps (pvc) wiki!
 
-## What is phila-vue-comps ([@philly/vue-comps](https://www.npmjs.com/package/@philly/vue-comps) in [npmjs.com](https://npmjs.com))?
+## What is phila-vue-comps ([@phila/vue-comps](https://www.npmjs.com/package/@phila/vue-comps) in [npmjs.com](https://npmjs.com))?
 
 phila-vue-comps (pvc, stands for Philadelphia vue components) is a library of vue components which can be used in any vue project.  Some of these are generic HTML components, wrapped in vue components.  Many of these components wrap specific components from the [City of Philadelphia Digital Standards](https://standards.phila.gov/guidelines/design-development/components/) so that they can be used with vue.
 
@@ -14,11 +14,11 @@ pvc does not run code to initiate a Vue instance or Vuex store.  It is basically
 
 In a project that USES pvc, you would:
 
-* In package.json add the dependency "@philly/vue-comps": "1.0.21", or in index.html add:
+* In package.json add the dependency "@phila/vue-comps": "2.0.9", or in index.html add:
 
-        <script src=“//unpkg.com/@philly/vue-comps@1.0.21/dist/phila-vue-comps.js></script>
+        <script src=“//unpkg.com/@phila/vue-comps@2.0.9/dist/phila-vue-comps.js></script>
 
-* Initiate the Vue instance and Vuex store, import the @philly/vue-comps package, and use individual .vue components from it
+* Initiate the Vue instance and Vuex store, import the @phila/vue-comps package, and use individual .vue components from it
 
 
 ## Example
@@ -91,13 +91,13 @@ The 4 Topic-related components are included first here in the wiki, so that anyt
 
 ## Event Emitting
 
-In order to separate this library from [@philly/vue-datafetch](https://www.npmjs.com/package/@philly/vue-datafetch) (pvd), the components above are not inflexibly tied to pvd's methods.
+In order to separate this library from [@phila/vue-datafetch](https://www.npmjs.com/package/@phila/vue-datafetch) (pvd), the components above are not inflexibly tied to pvd's methods.
 
 If a component emits an event, you can make it do anything.
 
 Many of the events of these components correspond to functions in pvd fairly closely (since the libraries were built together).
 
-If you are using @philly/vue-datafetch, you may be able to handle any event emitted by these components simply calling the a function in the pvd $controller:
+If you are using @phila/vue-datafetch, you may be able to handle any event emitted by these components simply calling the a function in the pvd $controller:
 
     handleSearchFormSubmit(value) {
       this.$controller.handleSearchFormSubmit(value);

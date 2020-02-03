@@ -45,7 +45,7 @@ The example above uses variables for "dropdownData", "searchString", and "dropdo
 
 ### Events
 
-|event|definition|
+|event|recommended datafetch tasks|
 |---|---|
 |trigger-combo-search|submits the current typed-out value|
 |trigger-clear-search|clears the current typed-out value|
